@@ -16,12 +16,21 @@
 
         <hr style="margin: 20px 0;">
 
-        <!-- 학생 등록 섹션 추가 -->
         <h3>학생 정보 등록</h3>
         <form id="studentForm">
             <input type="text" id="studentName" placeholder="학생 이름" required>
             <input type="text" id="studentId" placeholder="학번" required>
             <button type="submit">등록하기</button>
+        </form>
+
+        <hr style="margin: 20px 0;">
+
+        <!-- 게시판 섹션 추가 -->
+        <h3>자유 게시판</h3>
+        <form id="boardForm">
+            <input type="text" id="boardTitle" placeholder="글 제목" required>
+            <textarea id="boardContent" placeholder="글 내용" required style="width: 100%; margin-top: 5px;"></textarea>
+            <button type="submit">작성하기</button>
         </form>
     </div>
     <script src="js/student.js"></script>
